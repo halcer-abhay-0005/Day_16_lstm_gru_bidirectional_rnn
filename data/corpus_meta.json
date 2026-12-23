@@ -1,0 +1,8 @@
+{
+  "source": "https://www.gutenberg.org/cache/epub/35/pg35.txt",
+  "citation": "Wells, H. G. The Time Machine (1895). Project Gutenberg eBook #35, public domain in the United States.",
+  "characters": 29974,
+  "target_characters": 30000,
+  "unique_characters": 62,
+  "extraction": "Gutenberg body -> Chapter I -> typography normalised -> sentence-boundary cut"
+}

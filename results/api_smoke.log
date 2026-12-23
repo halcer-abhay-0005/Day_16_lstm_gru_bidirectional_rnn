@@ -1,0 +1,210 @@
+API smoke test against http://127.0.0.1:8016
+
+### health
+GET /health
+-> 200 OK
+{
+  "status": "ok"
+}
+
+### model info
+GET /model/info
+-> 200 OK
+{
+  "checkpoint": "lm_gru_T32_h64_seed2",
+  "arch": "gru",
+  "hidden": 64,
+  "vocab_size": 64,
+  "params": 28928,
+  "block": 32,
+  "val_bpc": 2.7279975069957247,
+  "test_bpc": 2.903696094246832
+}
+
+### ticket by path id
+GET /tickets/3
+-> 200 OK
+{
+  "id": 3,
+  "title": "Tokenizer drops curly quotes",
+  "priority": "Medium",
+  "status": "open",
+  "owner": "data"
+}
+
+### ticket: string id in an int path
+GET /tickets/abc
+-> 422 Unprocessable Content
+{
+  "detail": [
+    {
+      "type": "int_parsing",
+      "loc": [
+        "path",
+        "ticket_id"
+      ],
+      "msg": "Input should be a valid integer, unable to parse string as an integer",
+      "input": "abc"
+    }
+  ]
+}
+
+### ticket: unknown id
+GET /tickets/9999
+-> 404 Not Found
+{
+  "detail": "ticket 9999 not found"
+}
+
+### tickets filtered by query
+GET /tickets  params={"priority": "High", "limit": 3}
+-> 200 OK
+[
+  {
+    "id": 1,
+    "title": "LSTM forget gate stuck at 1.0",
+    "priority": "High",
+    "status": "open",
+    "owner": "ml-platform"
+  },
+  {
+    "id": 6,
+    "title": "Gradient clip fires on epoch 3",
+    "priority": "High",
+    "status": "investigating",
+    "owner": "research"
+  },
+  {
+    "id": 9,
+    "title": "BiLSTM accuracy collapses at inference",
+    "priority": "High",
+    "status": "open",
+    "owner": "ml-platform"
+  }
+]
+
+### tickets: enum is case-sensitive
+GET /tickets  params={"priority": "high"}
+-> 422 Unprocessable Content
+{
+  "detail": [
+    {
+      "type": "enum",
+      "loc": [
+        "query",
+        "priority"
+      ],
+      "msg": "Input should be 'Low', 'Medium', 'High' or 'Critical'",
+      "input": "high",
+      "ctx": {
+        "expected": "'Low', 'Medium', 'High' or 'Critical'"
+      }
+    }
+  ]
+}
+
+### tickets: limit below bound
+GET /tickets  params={"limit": 0}
+-> 422 Unprocessable Content
+{
+  "detail": [
+    {
+      "type": "greater_than_equal",
+      "loc": [
+        "query",
+        "limit"
+      ],
+      "msg": "Input should be greater than or equal to 1",
+      "input": "0",
+      "ctx": {
+        "ge": 1
+      }
+    }
+  ]
+}
+
+### vocab path id
+GET /vocab/5
+-> 200 OK
+{
+  "token_id": 5,
+  "char": "\"",
+  "is_special": false
+}
+
+### vocab: bad path type
+GET /vocab/seven
+-> 422 Unprocessable Content
+{
+  "detail": [
+    {
+      "type": "int_parsing",
+      "loc": [
+        "path",
+        "token_id"
+      ],
+      "msg": "Input should be a valid integer, unable to parse string as an integer",
+      "input": "seven"
+    }
+  ]
+}
+
+### vocab: id outside vocabulary
+GET /vocab/400
+-> 404 Not Found
+{
+  "detail": "token_id 400 is outside 0..63"
+}
+
+### generate
+POST /generate
+body: {"prompt": "The Time Traveller ", "n_tokens": 60, "temperature": 0.7, "seed": 5}
+-> 200 OK
+{
+  "prompt": "The Time Traveller ",
+  "text": "The Time Traveller to has a wints, and sen our tam\nthe pained his fat this nfy ",
+  "n_tokens": 60,
+  "temperature": 0.7,
+  "top_k": null,
+  "seed": 5
+}
+
+### generate: temperature out of bounds
+POST /generate
+body: {"prompt": "The ", "temperature": 3.0}
+-> 422 Unprocessable Content
+{
+  "detail": [
+    {
+      "type": "less_than_equal",
+      "loc": [
+        "body",
+        "temperature"
+      ],
+      "msg": "Input should be less than or equal to 2",
+      "input": 3.0,
+      "ctx": {
+        "le": 2.0
+      }
+    }
+  ]
+}
+
+### samples with query defaults overridden
+GET /samples  params={"limit": 2, "top_k": 8, "temperature": 0.7, "n_tokens": 60}
+-> 200 OK
+[
+  {
+    "temperature": 0.7,
+    "top_k": 8,
+    "seed": 7,
+    "text": "The Time Thaveller trink, a bees not\nin of course and place thou"
+  },
+  {
+    "temperature": 0.7,
+    "top_k": 8,
+    "seed": 8,
+    "text": "The Psychologist doon thing a mine, and the prone, and the fare "
+  }
+]
+

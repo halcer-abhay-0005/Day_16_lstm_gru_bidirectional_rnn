@@ -1,0 +1,40 @@
+{
+  "config": {
+    "arch": "lstm",
+    "vocab": 64,
+    "hidden": 64
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.003,
+    "clip_norm": 1.0,
+    "seed": 1,
+    "eval_every": 1,
+    "patience": 12,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "eps": 1e-08
+  },
+  "params": 37184,
+  "block": 32,
+  "val": {
+    "loss": 1.922508820600427,
+    "ppl": 6.838092514548956,
+    "bpc": 2.773593941545526,
+    "acc": 0.4629939718687207,
+    "tokens": 5972
+  },
+  "test": {
+    "loss": 2.0676050118381943,
+    "ppl": 7.905865970431124,
+    "bpc": 2.9829234970961296,
+    "acc": 0.41905240247781683,
+    "tokens": 5973
+  },
+  "seconds": 25.60682991700014,
+  "clip_events": 0,
+  "best_epoch": 80,
+  "stopped_early": true,
+  "vocab_file": "vocab.json"
+}

@@ -1,0 +1,90 @@
+tagging task: T=24, symbols=8, positives=0.319, majority acc=0.681
+
+[forward] params=11042 hidden=48
+  epoch 01 | train loss 0.4877 acc 0.788 | val acc 0.797 | clipped batches 1
+  epoch 02 | train loss 0.4526 acc 0.797 | val acc 0.796 | clipped batches 0
+  epoch 03 | train loss 0.4459 acc 0.798 | val acc 0.799 | clipped batches 0
+  epoch 04 | train loss 0.4461 acc 0.798 | val acc 0.797 | clipped batches 0
+  epoch 05 | train loss 0.4458 acc 0.797 | val acc 0.799 | clipped batches 0
+  epoch 06 | train loss 0.4442 acc 0.797 | val acc 0.798 | clipped batches 0
+  epoch 07 | train loss 0.4453 acc 0.797 | val acc 0.799 | clipped batches 0
+  epoch 08 | train loss 0.4436 acc 0.798 | val acc 0.794 | clipped batches 0
+  epoch 09 | train loss 0.4442 acc 0.798 | val acc 0.798 | clipped batches 0
+  epoch 10 | train loss 0.4429 acc 0.797 | val acc 0.799 | clipped batches 0
+  epoch 11 | train loss 0.4429 acc 0.797 | val acc 0.799 | clipped batches 0
+  epoch 12 | train loss 0.4437 acc 0.797 | val acc 0.799 | clipped batches 0
+  epoch 13 | train loss 0.4430 acc 0.798 | val acc 0.799 | clipped batches 0
+  epoch 14 | train loss 0.4429 acc 0.798 | val acc 0.798 | clipped batches 0
+  epoch 15 | train loss 0.4423 acc 0.798 | val acc 0.798 | clipped batches 0
+
+[bidirectional-matched] params=11834 hidden=34
+  epoch 01 | train loss 0.4679 acc 0.782 | val acc 0.800 | clipped batches 0
+  epoch 02 | train loss 0.4459 acc 0.797 | val acc 0.799 | clipped batches 0
+  epoch 03 | train loss 0.4446 acc 0.797 | val acc 0.799 | clipped batches 0
+  epoch 04 | train loss 0.4442 acc 0.797 | val acc 0.796 | clipped batches 0
+  epoch 05 | train loss 0.4436 acc 0.797 | val acc 0.800 | clipped batches 0
+  epoch 06 | train loss 0.4400 acc 0.800 | val acc 0.804 | clipped batches 0
+  epoch 07 | train loss 0.4319 acc 0.806 | val acc 0.807 | clipped batches 0
+  epoch 08 | train loss 0.4118 acc 0.816 | val acc 0.823 | clipped batches 0
+  epoch 09 | train loss 0.3903 acc 0.825 | val acc 0.824 | clipped batches 0
+  epoch 10 | train loss 0.3786 acc 0.830 | val acc 0.837 | clipped batches 0
+  epoch 11 | train loss 0.3523 acc 0.845 | val acc 0.854 | clipped batches 0
+  epoch 12 | train loss 0.3090 acc 0.868 | val acc 0.882 | clipped batches 0
+  epoch 13 | train loss 0.2562 acc 0.892 | val acc 0.900 | clipped batches 0
+  epoch 14 | train loss 0.2191 acc 0.910 | val acc 0.922 | clipped batches 0
+  epoch 15 | train loss 0.1578 acc 0.943 | val acc 0.955 | clipped batches 0
+
+[bidirectional-wide] params=22082 hidden=48
+  epoch 01 | train loss 0.4622 acc 0.788 | val acc 0.798 | clipped batches 0
+  epoch 02 | train loss 0.4460 acc 0.797 | val acc 0.799 | clipped batches 0
+  epoch 03 | train loss 0.4445 acc 0.798 | val acc 0.799 | clipped batches 0
+  epoch 04 | train loss 0.4400 acc 0.801 | val acc 0.801 | clipped batches 0
+  epoch 05 | train loss 0.4181 acc 0.814 | val acc 0.827 | clipped batches 0
+  epoch 06 | train loss 0.3620 acc 0.844 | val acc 0.862 | clipped batches 0
+  epoch 07 | train loss 0.2913 acc 0.880 | val acc 0.899 | clipped batches 0
+  epoch 08 | train loss 0.2122 acc 0.918 | val acc 0.930 | clipped batches 0
+  epoch 09 | train loss 0.1516 acc 0.943 | val acc 0.951 | clipped batches 0
+  epoch 10 | train loss 0.1055 acc 0.964 | val acc 0.974 | clipped batches 0
+  epoch 11 | train loss 0.0496 acc 0.990 | val acc 0.996 | clipped batches 0
+  epoch 12 | train loss 0.0222 acc 0.997 | val acc 0.999 | clipped batches 0
+  epoch 13 | train loss 0.0096 acc 1.000 | val acc 1.000 | clipped batches 0
+  epoch 14 | train loss 0.0063 acc 1.000 | val acc 1.000 | clipped batches 0
+  epoch 15 | train loss 0.0050 acc 1.000 | val acc 1.000 | clipped batches 0
+forward                  offline 0.798 (recall 0.578) streaming 0.798 (recall 0.578)
+bidirectional-matched    offline 0.956 (recall 0.891) streaming 0.682 (recall 0.378)
+bidirectional-wide       offline 1.000 (recall 0.999) streaming 0.656 (recall 0.354)
+
+[leaky next-token model] params=28992
+  epoch 01 | train loss 3.4321 acc 0.123 | val acc 0.177 | clipped batches 0
+  epoch 02 | train loss 3.0082 acc 0.171 | val acc 0.200 | clipped batches 0
+  epoch 03 | train loss 2.6990 acc 0.290 | val acc 0.416 | clipped batches 0
+  epoch 04 | train loss 2.1469 acc 0.503 | val acc 0.590 | clipped batches 0
+  epoch 05 | train loss 1.5281 acc 0.648 | val acc 0.710 | clipped batches 0
+  epoch 06 | train loss 1.0674 acc 0.773 | val acc 0.824 | clipped batches 0
+  epoch 07 | train loss 0.7615 acc 0.864 | val acc 0.892 | clipped batches 0
+  epoch 08 | train loss 0.5591 acc 0.911 | val acc 0.929 | clipped batches 0
+  epoch 09 | train loss 0.4248 acc 0.935 | val acc 0.943 | clipped batches 0
+  epoch 10 | train loss 0.3361 acc 0.950 | val acc 0.951 | clipped batches 0
+  epoch 11 | train loss 0.2773 acc 0.956 | val acc 0.958 | clipped batches 0
+  epoch 12 | train loss 0.2339 acc 0.962 | val acc 0.961 | clipped batches 0
+  epoch 13 | train loss 0.2038 acc 0.966 | val acc 0.964 | clipped batches 0
+  epoch 14 | train loss 0.1814 acc 0.969 | val acc 0.967 | clipped batches 0
+  epoch 15 | train loss 0.1630 acc 0.971 | val acc 0.968 | clipped batches 0
+  epoch 16 | train loss 0.1491 acc 0.973 | val acc 0.969 | clipped batches 0
+  epoch 17 | train loss 0.1392 acc 0.973 | val acc 0.969 | clipped batches 0
+  epoch 18 | train loss 0.1289 acc 0.975 | val acc 0.970 | clipped batches 0
+  epoch 19 | train loss 0.1221 acc 0.975 | val acc 0.972 | clipped batches 0
+  epoch 20 | train loss 0.1148 acc 0.976 | val acc 0.971 | clipped batches 0
+  epoch 21 | train loss 0.1091 acc 0.977 | val acc 0.973 | clipped batches 0
+  epoch 22 | train loss 0.1041 acc 0.978 | val acc 0.973 | clipped batches 0
+  epoch 23 | train loss 0.1002 acc 0.978 | val acc 0.974 | clipped batches 0
+  epoch 24 | train loss 0.0965 acc 0.979 | val acc 0.973 | clipped batches 0
+  epoch 25 | train loss 0.0932 acc 0.979 | val acc 0.974 | clipped batches 0
+  epoch 26 | train loss 0.0902 acc 0.979 | val acc 0.974 | clipped batches 0
+  epoch 27 | train loss 0.0871 acc 0.980 | val acc 0.973 | clipped batches 0
+  epoch 28 | train loss 0.0858 acc 0.980 | val acc 0.974 | clipped batches 0
+  epoch 29 | train loss 0.0830 acc 0.981 | val acc 0.974 | clipped batches 0
+  epoch 30 | train loss 0.0815 acc 0.980 | val acc 0.975 | clipped batches 0
+
+leaky next-token model: 0.153 bpc (honest causal LSTM: ~2.98)
+wrote results/tagging.csv, tagging_curves.csv, leakage_demo.md, tagging.md, bidirectional_leakage.png

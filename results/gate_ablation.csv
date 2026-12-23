@@ -1,0 +1,8 @@
+variant,bpc,acc,note
+as trained,2.773593941545526,0.4629939718687207,
+forget gate = 1.0,4.8364392377955525,0.24196249162759545,never forget: cell state is carried unchanged
+forget gate = 0.5,2.9938537291178973,0.4184527796383121,fixed geometric decay
+forget gate = 0.0,3.50596806932588,0.3221701272605492,no memory of previous step at all
+input gate = 0.0,5.691389850154486,0.16091761553918285,nothing new can enter the cell
+output gate = 1.0,7.558979907947331,0.08221701272605492,cell state always fully exposed
+candidate = 0.0,5.691389850154486,0.16091761553918285,"nothing to write, so memory stays at zero"

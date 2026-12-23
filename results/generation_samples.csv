@@ -1,0 +1,91 @@
+arch,prompt,temperature,top_k,text,chars,distinct_1,distinct_2,distinct_3,longest_repeat,longest_repeat_text,copy_rate_8word
+lstm,The Time Traveller ,0.3,,"The Time Traveller his for the said the Time Traveller the Time Traveller the ding the thing his of whe light the look a surned. ""I the Psychologist the moveller the beck a modes of the wast and the Time Traveller the that the Time Travell",239,0.113,0.3697,0.4768,25,d the Time Traveller the ,0.0
+lstm,The Time Traveller ,0.7,,"The Time Traveller clicel at is in the was explome, shat that it hast of
+the Psycholl prase, and a. but he becure. The Psycholly he sadd that seem dith sust the Medical Man the exporonist he
+distly pereatry the dotres the fire in a than wa",239,0.113,0.4706,0.7468,11,he Psycholl,0.0
+lstm,The Time Traveller ,0.7,8,"The Time Traveller clicel at is mather was doritar, when that move
+furn and has
+wand ane
+than the Time Traveller to the move bet had of a decting ackundest.
+
+""It
+the Psychologist. Then it he
+minger the frough rave the wand his of a than wa",239,0.1176,0.4515,0.6737,18,he Time Traveller ,0.0
+lstm,The Time Traveller ,1.0,,"The Time Traveller and
+craish- in time..
+""I sentene that thared, a durod the Maclick any
+tha forf aist. Do'k arout. We all the yee Medencla beling heve myought if. Then Time Traveller, at he
+brouss of intopprencly thime? We sam or oul
+""aug",239,0.1381,0.5378,0.8186,15, Time Traveller,0.0
+lstm,I saw the ,0.3,,I saw the Time Traveller the mome all the becked he said her a congat his said his a mite to the becked the Time Traveller that the Time Traveller his said the Time Traveller thing and the Time Traveller to the cand his said he wa,230,0.0913,0.2707,0.386,23,d the Time Traveller th,0.0
+lstm,I saw the ,0.7,,"I saw the Time al us so dor tho in the bece, and cain the
+Psychoong had in a mock a fore ints of a meroris, and the
+Tit, and an that the Psychologist, a sove the lating the got was a surted his the ont to the that it the Psycholud",230,0.113,0.441,0.6667,13,t the Psychol,0.0
+lstm,I saw the ,0.7,8,"I saw the Time al us so hhe three fored of the Psychologinet of
+the Psycholl stand and the wion sable the tome sout interimitate fad the Time Traveller and the Time Traveller sever a prestent. ""You's have the that it the Time
+Trea",230,0.1261,0.4236,0.6316,21,d the Time Traveller ,0.0
+lstm,I saw the ,1.0,,"I saw the Time of whee ferseret on shis lact, have
+dimple
+dy. ""At ald I immachidinc his dimuthinn amation."" And to Fily dicol. ""Thand his flrachry, vell sorker acking slong the wasd
+ane the concurion. ""Ourait that him?"" said - ave",230,0.1391,0.5721,0.886,5, his ,0.0
+lstm,It was ,0.3,,It was all me his the parter the down the fore a mith a was and the meat a said he said the Time Traveller his the was and the Psychologist it the Time Traveller the thing the Time Traveller to the bere the lather the Time Trav,227,0.1057,0.3451,0.5067,21, the Time Traveller t,0.0
+lstm,It was ,0.7,,"It was all
+conet not and thing his the Psychould here Tire Time Traveller rodimbed his fure in
+about the Psychold hurd at be seceed of hel and the Psychologist for insentelade hin the ofth of the dichorly are shered the sabler ",227,0.1057,0.469,0.72,12, the Psychol,0.0
+lstm,It was ,0.7,8,"It was all
+hin were firs of he penting at and has it mact. ""At ald as an aromind his figut of Space, extren, his
+gexing to the beght have a mutt the Time Traveller the thing was a surted his the mench, her of the Time Traveller",227,0.1278,0.4602,0.7111,19, the Time Traveller,0.0
+lstm,It was ,1.0,,"It was all
+as at hat appersule fomer of
+up revealber, ""Iw sabote.
+
+""What He Med Filby dguterat and the puntally Timy Traveller I redilbed.
+
+""You
+sean the Time Traveller. It's The Meding, and the peralost,""
+sable wat in sta bey ",227,0.1422,0.5268,0.7848,10, Traveller,0.0
+gru,The Time Traveller ,0.3,,"The Time Traveller the Time Traveller to the Time Traveller the Time Traveller a ment the Time Traveller the Time Traveller dimonsions of the lather the room the light of the Time Traveller a more, and so the land the lable the Time Travel",239,0.0795,0.2521,0.3376,39, the Time Traveller the Time Traveller ,0.0
+gru,The Time Traveller ,0.7,,"The Time Traveller beechide. He ints this mather lads, pereard the
+Traveller a book a oull a hiss hever to be the liss begin three at be that she bect antor the Medical Man in the persmet in
+instond it as the lang the peasing the Time
+Trim",239,0.1046,0.4202,0.6878,10,Traveller ,0.0
+gru,The Time Traveller ,0.7,8,"The Time Traveller beechide. He have tho ghes to the fires all the
+Traveller a creat dow the
+Time Trivellee this spence stove fure are said his plains ane this net roon a ment of it sod was a soore the Psychologist. The Medical Man, ""
+head",239,0.1213,0.5084,0.7637,10,Traveller ,0.0
+gru,The Time Traveller ,1.0,,"The Time Traveller acl at explesifurenever foore?""
+
+We net a gitll by of
+the Praslate to the
+Very Youre as amens, his of the
+Tive Time Time
+Travelifit.
+
+Whoarida tore we haid his fring, was Time,"" shis, verion.
+
+Chlough about simeast Filuc",239,0.1441,0.5447,0.8077,8,e Time T,0.0
+gru,I saw the ,0.3,,I saw the Time Traveller the Time Traveller the lable the Time Traveller the Time Traveller the bectering to the siches and the lable is a mond the for and the Time Traveller thing a with a dithe the Time Traveller the Time Travel,230,0.0913,0.2707,0.3553,43, the Time Traveller the Time Traveller the ,0.0
+gru,I saw the ,0.7,,"I saw the Psycholoughat his sowe the prace the Psychologistod a time gat ar a sat a hist mets she accusted the Time Trured the Medical Man do dithe spacconse the gire, beat so suble
+contsling have mone to the seatcen. And the
+Psyc",230,0.1217,0.4934,0.7281,13, the Psycholo,0.0
+gru,I saw the ,0.7,8,"I saw the Medicil the Time Traveller to se we thin sed thate that in a sight on the
+fort of we he dimensions parsine at in the Time Traveller absions in the Time Traveller the Traveller wist the limensions on the lest of a tha kna",230,0.1043,0.3493,0.5307,23, in the Time Traveller ,0.0
+gru,I saw the ,1.0,,"I saw the Medicol timension. Ho mand tien at dolr Siffrifaly pactige have that'h a alonk chuteed Man the its of the
+caxh bath man I poon acise trovericcarion that expleer the key mice?"" spere, and spem-dors, But on. At the sabeet
+",230,0.1565,0.5808,0.8553,5, the ,0.0
+gru,It was ,0.3,,"It was a mane to the Time Traveller the lacked a mote of the mine thing the Psychologist. ""It's mention was in the was and the Psychologist of the Time Traveller the bectore, and so the lather the land the lable the Time Travel",227,0.1233,0.3894,0.5333,24, the Time Traveller the ,0.0
+gru,It was ,0.7,,"It was aborat but leal the uporad to me we thin sees hads that in a siful, was a into lays of a inting to the spaceune Psychologist of it a muth the Medical Man in the persmet in
+instond it as the lang the peasing the Time
+Trim",227,0.1145,0.469,0.7244,7, the pe,0.0
+gru,It was ,0.7,8,"It was a mached the Time Triveller, and the Psychologisted a with a the fart the
+Time Trivellee this spence stove fure are said his plains ane this net roon a ment of it sod was a soore the Psychologist. The Medical Man, ""
+head",227,0.1233,0.4735,0.7067,17, the Psychologist,0.0
+gru,It was ,1.0,,"It was all
+at but in aring,"" said the Pryceolomace the
+Pwiscaured bate
+that.
+
+""Bat it intter sable. I's the goth five have in ead of in oul own ark mation that dore-.""
+
+Dond was Manint. One crours, ""eresss that it shemedod
+aly ",227,0.1467,0.5759,0.8251,6, that ,0.0

@@ -1,0 +1,11 @@
+arch,quantity,value,grad_mean_abs
+lstm,input,0.7895,0.000341
+lstm,forget,0.79,0.000932
+lstm,output,0.5473,0.001871
+lstm,candidate_abs,0.8447,0.002206
+lstm,cell_abs,3.7413,
+lstm,hidden_abs,0.8456,
+gru,update,0.0691,0.000415
+gru,reset,0.457,0.001642
+gru,candidate_abs,0.5537,0.003054
+gru,hidden_abs,0.5155,

@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-23T09:52:01+00:00",
+  "python": "3.15.2",
+  "numpy": "2.5.4",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "corpus": {
+    "source": "https://www.gutenberg.org/cache/epub/35/pg35.txt",
+    "citation": "Wells, H. G. The Time Machine (1895). Project Gutenberg eBook #35, public domain in the United States.",
+    "characters": 29974,
+    "target_characters": 30000,
+    "unique_characters": 62,
+    "extraction": "Gutenberg body -> Chapter I -> typography normalised -> sentence-boundary cut"
+  },
+  "n_train_windows": 750,
+  "n_val_windows": 187,
+  "n_test_windows": 187,
+  "representative_seed": {
+    "lstm": "1",
+    "gru": "2"
+  },
+  "elapsed_seconds": 8.5
+}
