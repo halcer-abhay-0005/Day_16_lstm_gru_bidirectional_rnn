@@ -1,5 +1,11 @@
 # Daily report — Day 16
 
+- **Assignment:** Day 16 - LSTM_GRU_BIDIRECTIONAL_RNN
+- **Date:** 2026-12-23
+- **Repository URL:** https://github.com/halcer-abhay-0005/Day_16_lstm_gru_bidirectional_rnn.git
+- **Latest commit hash:** ``
+- **Pull Request:** N/A — no pull request created
+
 ## Topics learned
 
 LSTM cell state and the three sigmoid gates; GRU update/reset gates and what
