@@ -103,9 +103,10 @@ Three readings, in increasing order of surprise:
 
 1. **Input = 0 and candidate = 0 both collapse to 5.691 bpc.** With nothing
    written, `c` stays at its zero initial value and `h = 0`, so the readout
-   reduces to the bias term. 5.69 is the entropy of the character marginal, and
-   the fact that two different ablations land on the same number is a useful
-   sanity check that the gate wiring is what I think it is.
+   reduces to its bias term. Two different ablations landing on the same number
+   is a useful sanity check that the gate wiring is what I think it is. Note
+   that 5.69 is *worse* than the unigram model's 4.45 bpc: the bias was trained
+   while `h` was doing the work, so it never became a marginal estimate.
 2. **Forget = 0 costs 0.73 bpc** (2.774 → 3.506). With no memory of the previous
    step, the model is close to a context-free character model that reads only
    the current token. That is the gate doing real work.

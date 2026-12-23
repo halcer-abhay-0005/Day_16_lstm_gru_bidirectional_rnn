@@ -11,9 +11,8 @@ leaderboard entry, and this version is short enough to read.
 
 from __future__ import annotations
 
-from collections import Counter, defaultdict
+from collections import Counter
 from dataclasses import dataclass
-from itertools import islice
 
 import numpy as np
 

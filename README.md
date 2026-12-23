@@ -16,9 +16,10 @@ On 30,000 characters of *The Time Machine*, a 64-unit GRU reaches **2.92 bits
 per character** on held-out text, a 64-unit LSTM **2.99**, and the best count
 model (a 4-gram) **3.41**. A forward-only tagger cannot label a future-dependent
 event; a bidirectional one with 7% more parameters raises positive recall from
-0.58 to 0.89 on that event — and loses almost all of it when the future is removed at inference
-time. A bidirectional encoder asked to predict the next character while reading
-the whole window scores **0.15 bpc**, which is not skill, it is the answer key.
+0.58 to 0.89 on that event — and loses almost all of it when the future is
+removed at inference time. A bidirectional encoder asked to predict the next
+character while reading the whole window scores **0.15 bpc**, which is not
+skill, it is the answer key.
 
 ## Results
 
@@ -26,8 +27,9 @@ the whole window scores **0.15 bpc**, which is not skill, it is the answer key.
 
 Corpus 29,975 characters, vocabulary 64 (62 characters, `<pad>`, `<unk>`),
 window T=32. Train/val/test are contiguous blocks: 23,980 / 2,997 / 2,998
-characters, 750 / 187 / 187 windows. Three seeds per architecture; the checkpoint used for the figures and
-the API is the seed with the best *validation* bpc.
+characters, 750 / 187 / 187 windows. Three seeds per architecture; the
+checkpoint used for the figures and the API is the seed with the best
+*validation* bpc.
 
 | model | params | best epoch | val bpc | test bpc | test accuracy | train time |
 |---|---|---|---|---|---|---|
@@ -112,9 +114,10 @@ its own target. Details in `docs/bidirectional.md` and
 
 Fixed-seed samples from three prompts, temperature {0.3, 0.7, 1.0}, top-k {all,
 8}: all 24 are in `results/generation_samples.md`. None contains an 8-word run
-copied from training. At temperature 0.3 the models fall into 39–43 character
-loops; at 1.0 the distinct-2 ratio rises from ~0.30 to ~0.56 and the text gets
-more varied and less coherent. Same weights, different decoder.
+copied from training. At temperature 0.3 the models fall into 21–43 character
+loops (the GRU is the worst offender at 43); at 1.0 the distinct-2 ratio rises
+from ~0.30 to ~0.56 and the text gets more varied and less coherent. Same
+weights, different decoder.
 
 A representative sample (GRU, temperature 0.7, top-k 8, seed 11):
 
